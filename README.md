@@ -197,3 +197,9 @@ Voir `.env.example`. En production, ces valeurs sont **obligatoires** et ne sont
 - Stockage des photos sur un service compatible **S3** (l'interface `IFileStorage` est prête).
 - Notifications (nouvelle proposition, nouveau message).
 - Avant le lancement : vérifier la loi malienne sur les données personnelles et rédiger les conditions d'utilisation (liste des objets interdits).
+
+---
+
+## 11. Licence
+
+TradX est distribué sous [licence MIT](LICENSE) : vous pouvez utiliser, modifier et partager ce code, à condition de conserver la mention de copyright.
